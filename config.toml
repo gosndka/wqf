@@ -31,7 +31,7 @@ archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.a
 
 [Music-Morphe]
 app-name = "Music"
-patches-source = "MorpheApp/morphe-patches"
+patches-source = "wchill/rvx-morphed"
 cli-source = "MorpheApp/morphe-cli"
 rv-brand = "Morphe"
 build-mode = "both"
